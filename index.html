@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Blessing Esabu links</title>
+<meta name="description" content="All links for Blessing Esabu (Tech Sis): LinkedIn, Instagram, research, WhatsApp, email and more.">
+<meta property="og:title" content="Blessing Esabu">
+<meta property="og:description" content="Computer engineering, FPGA and applied research. All my links.">
+<meta property="og:image" content="https://tech-sis123.github.io/Links/photo.jpg">
+<link rel="icon" href="https://tech-sis123.github.io/My-academic-pages/images/favicon.svg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap">
+<style>
+/* Colours follow the research site's sunrise theme */
+:root{color-scheme:light dark;--bg:light-dark(#e8d5b7,#1a0f0a);--ink:light-dark(#1a0f0a,#e8d5b7);--red:light-dark(#b3182e,#ff8793)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.45 Inter,Helvetica,Arial,sans-serif;overflow-x:clip}
+main{max-width:600px;margin:auto;padding:0 20px 40px}
+a,button{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<style>
+.photo{display:block;width:calc(100% + 40px);height:auto;margin:0 -20px;aspect-ratio:1023/820;object-fit:cover}
+h1{font-size:clamp(44px,14.6vw,86px);font-weight:800;line-height:.9;letter-spacing:-.055em;margin:22px 0 0}
+header p{margin:14px 0 24px;font-size:17px}
+</style>
+<header>
+<img class="photo" src="photo.jpg" width="1023" height="820" alt="Portrait of Blessing Esabu in a black blazer">
+<h1>Blessing<br>Esabu</h1>
+<p>Tech Sis. Computer engineering student at the University of Lagos, working across backend, FPGA and applied research.</p>
+</header>
+<style>
+ul{list-style:none;margin:0;padding:0;border-top:7px solid var(--ink)}
+li{display:flex;align-items:stretch;border-bottom:2px solid var(--ink)}
+li a{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 26px;align-items:center;padding:13px 0;min-height:70px;text-decoration:none;transition:padding .15s}
+b{display:block;font-size:25px;font-weight:750;letter-spacing:-.025em;line-height:1.1}
+li span{font-size:15px;overflow-wrap:anywhere}
+li a svg{width:24px;height:24px;stroke:currentColor;stroke-width:3.5;fill:none}
+li a:hover,li a:active{background:var(--ink);color:var(--bg);padding-inline:12px}
+button{align-self:center;margin-left:14px;min-height:44px;min-width:76px;border:0;background:var(--red);color:light-dark(#fff,#1a0f0a);font:700 15px Inter,Helvetica,Arial,sans-serif;cursor:pointer}
+</style>
+<ul id="links">
+<li><a href="https://www.linkedin.com/in/tech-sis1813"><div><b>LinkedIn</b><span>tech-sis1813</span></div></a></li>
+<li><a href="https://www.instagram.com/techsissy"><div><b>Instagram</b><span>@techsissy</span></div></a></li>
+<li><a href="https://tech-sis123.github.io/My-academic-pages/"><div><b>Research website</b><span>Projects and academic work</span></div></a></li>
+<li><a href="https://wa.me/2347048413823"><div><b>WhatsApp</b><span>+234 704 841 3823</span></div></a><button id="copy-phone" data-c="+2347048413823" aria-label="Copy phone number">Copy</button></li>
+<li><a href="mailto:esabublessing7@gmail.com"><div><b>Email</b><span>esabublessing7@gmail.com</span></div></a><button id="copy-email" data-c="esabublessing7@gmail.com" aria-label="Copy email address">Copy</button></li>
+<li><a href="https://esabu-blessing.xyz"><div><b>Portfolio</b><span>esabu-blessing.xyz</span></div></a></li>
+<li><a href="https://github.com/Tech-sis123"><div><b>GitHub</b><span>Tech-sis123</span></div></a></li>
+<li><a href="https://x.com/techsis_1813"><div><b>X</b><span>@techsis_1813</span></div></a></li>
+</ul>
+</main>
+<script>{
+for(const a of document.querySelectorAll('#links a')){a.target='_blank';a.rel='noopener';a.insertAdjacentHTML('beforeend','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M7 5h12v12"/></svg>')}
+for(const b of document.querySelectorAll('button'))b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied'}catch{b.textContent='Hold to copy'}setTimeout(()=>b.textContent='Copy',1800)}
+}</script>
+</body></html>
